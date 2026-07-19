@@ -1,0 +1,6 @@
+{
+  "name": "RX MED VISION",
+  "description": "Professional counselling and digital PDF platform for medical, veterinary, agriculture, pharmacy, and nursing students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
